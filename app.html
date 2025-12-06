@@ -1,0 +1,30 @@
+<h1>For loops in Angular </h1>
+
+<!-- <h2>{{user[0]}}</h2>
+<h2>{{user[1]}}</h2>
+<h2>{{user[0]}}</h2>
+<h2>{{user[2]}}</h2>
+<h2>{{user[3]}}</h2>
+<h2>{{user[4]}}</h2> -->
+
+<!-- @For(user of user){
+  <h2>{{user}}</h2>
+} -->
+
+@for(user of user;track user ){
+  <h2>{{user}}</h2>
+}
+<hr>
+@for (students of students; track students.name; let id = $index) {
+  <h2>
+    <span>{{ id }}</span>
+    <span>{{ students.name }}</span>
+    <span> - {{ students.age }}</span>
+    <span> - {{ students.course }}</span>
+    <button (click)="getName(students.name)">Get id</button>
+  </h2>
+}
+
+
+
+
